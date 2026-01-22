@@ -1,0 +1,38 @@
+package edu.lu.css.java;
+
+	import java.util.Scanner;
+
+	public class BugPopulation {
+	    public static void main(String[] args) {
+
+	        Scanner keyboard = new Scanner(System.in);
+
+	        System.out.print("Enter the total volume of your house ");
+	        double houseVolume = keyboard.nextDouble();
+
+	        System.out.print("Enter the estimated number of roaches in your house: ");
+	        int startPopulation = keyboard.nextInt();
+
+	        int countWeeks = 0;
+	        double population = startPopulation;
+	        double totalBugVolume = population * ONE_BUG_VOLUME;
+
+	        while (totalBugVolume < houseVolume) {
+	            population = population + (GROWTH_RATE * population);
+	            totalBugVolume = population * ONE_BUG_VOLUME;
+	            countWeeks++;
+	        }
+
+	        System.out.println("Starting with a roach population of "
+	                + startPopulation);
+	        System.out.println("and a house with a volume of "
+	                + houseVolume + " cubic feet,");
+	        System.out.println("after " + countWeeks + " weeks,");
+	        System.out.println("the house will be filled");
+	        System.out.println("floor to ceiling with roaches.");
+	        System.out.println("There will be " + (int) population + " roaches.");
+	    }
+
+	    public static final double GROWTH_RATE = 0.95;
+	    public static final double ONE_BUG_VOLUME = 0.002;
+	}

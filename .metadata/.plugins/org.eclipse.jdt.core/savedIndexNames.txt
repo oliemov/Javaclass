@@ -1,0 +1,12 @@
+INDEX VERSION 1.134+C:\Users\USER\eclipse-workspace\.metadata\.plugins\org.eclipse.jdt.core
+826615717.index
+2423608810.index
+382921578.index
+124072533.index
+4171435735.index
+3917109473.index
+3009928535.index
+2592841183.index
+2425294696.index
+1865797976.index
+533592148.index
